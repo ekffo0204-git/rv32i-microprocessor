@@ -1,0 +1,8 @@
+sw x6, 6(x10)
+sh x7, 4(x4)
+sb x8, 8(x9)
+lw x1, 6(x10)
+lh x1, 4(x4)
+lb x1, 8(x9)
+lbu x1, 4(x9)
+lhu x1, 4(x4)
